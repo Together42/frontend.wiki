@@ -1,10 +1,7 @@
 Welcome to the frontend wiki!
 > 집현전 사서들이 조금 더 많은 상호작용이 있으면 좋겠다는 생각을 했습니다. 더 많이 만나서 친해지기도 하고, 더 많은 프로젝트를 같이 할 수 있으면 좋을 것 같았습니다. 따라서 신청자끼리 랜덤매칭을 하여 모임을 가지는 웹 서비스를 제작했습니다.
 
-이 곳은 친해지길 바라 WIKI입니다. 정리는 이 곳에 해두었지만, 직접 코드를 올리고 이슈를 달았던 곳은 아래에 있습니다. 이 곳은 개인적으로 공부한 내용, 회의 내용 등을 정리해두는 공간으로 사용합니다.
-
-- [Together 42 origin repository](https://github.com/Together42/frontend)
-- [All the issues](https://github.com/Together42/frontend/issues)
+이 곳은 개인적으로 공부한 내용, 회의 내용 등을 정리해두는 공간으로 사용합니다.
 
 ## 🌺 이번 프로젝트 정리의 목표
 
